@@ -7,6 +7,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## TODO
 
+## [0.12.138] - 2026-11-28
+### Changed
+- Security: the camera live-video relay (no login) now only passes Home Assistant's camera video files (/api/hls/<token>/...) - before, anyone who could reach the controller could send any request through it to Home Assistant
+
 ## [0.12.137] - 2026-11-27
 ### Changed
 - Fix: after restoring a Home Assistant backup the controller didn't start (its database files came back without the permissions the database needs, so MariaDB stopped with Permission denied) - the controller now fixes the permissions on every start

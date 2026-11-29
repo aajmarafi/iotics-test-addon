@@ -7,6 +7,12 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## TODO
 
+## [0.12.139] - 2026-11-29
+### Changed
+- Much lower CPU use on installations with a long device history: the device activity history is now indexed, so lookups no longer read the whole table (on a 2-year-old installation the database was using about a third of a CPU all the time)
+- If the database can't be started, the add-on log now says so clearly (your data is not deleted, where it is, how to go back) instead of only "MariaDB failed to start"
+- Safety net for updates: when the database files can't be opened at all and an automatic backup exists, the unreadable files are kept under another name (database.unreadable-<date>), a new database is created and the controller restores your data from the automatic backup by itself. Nothing is deleted. (Not yet tried on a real server)
+
 ## [0.12.138] - 2026-11-28
 ### Changed
 - Security: the camera live-video relay (no login) now only passes Home Assistant's camera video files (/api/hls/<token>/...) - before, anyone who could reach the controller could send any request through it to Home Assistant

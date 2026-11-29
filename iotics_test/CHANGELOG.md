@@ -7,6 +7,12 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## TODO
 
+## [0.12.140] - 2026-11-29
+### Changed
+- History is now kept for the past 3 months, always: device activity and logs older than 3 months are removed automatically (a few minutes after start and then once a day), together with login tokens that can no longer be used. Device usage totals therefore cover the past 3 months
+- Much lower memory use: the automatic backup now writes the big history tables row by row instead of loading them completely into memory (on a 2-year-old installation the controller used about 2.6 GB of RAM because of this)
+- The first clean-up on an old installation also gives the freed disk space back
+
 ## [0.12.139] - 2026-11-29
 ### Changed
 - Much lower CPU use on installations with a long device history: the device activity history is now indexed, so lookups no longer read the whole table (on a 2-year-old installation the database was using about a third of a CPU all the time)

@@ -7,6 +7,23 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## TODO
 
+## [0.13.4] - 2026-11-30
+### Changed
+- Test build
+- Import from Home Assistant no longer offers devices that are switched off (disabled) in Home Assistant; imported, they could only show as unavailable (reported with cameras from UniFi Protect)
+- 0.13.3 published to all users on 2026-11-30 (public add-on repository iotics-live/iotics-Controller: settings, changelog, Requirements / Supported devices notes)
+- Public changelog text for 0.13.3 now also says the controller is ready for cameras (coming with the next app update)
+
+## [0.13.3] - 2026-11-30
+### Changed
+- First public build of the new controller (same code as test build 0.12.141): .NET 10 base, much lower CPU and memory use, history kept for the past 3 months, data in the add-on's own folder, own login key per installation
+- 64-bit only (Intel/AMD and ARM 64-bit), needs Home Assistant OS
+- Added a "Supported devices" note for the public add-on page and changelog: 32-bit devices are not supported and stay on 0.12.122
+- The public add-on page and its short description now say clearly that Iotics needs Home Assistant OS (HAOS), 64-bit; it does not work with Home Assistant alone (Container / Core)
+- Prepared the public release: the build can now make the public image (iotics/iotics-controller) for the two 64-bit CPU types, only after typing PUBLIC, and it never overwrites a published version
+- The public add-on settings for the next release are kept in public-addon/ (64-bit only; 32-bit ARM devices stay on 0.12.122)
+- Notes waiting under TODO are now added to the next build's changelog entry automatically
+
 ## [0.12.141] - 2026-11-30
 ### Changed
 - Security: every installation now signs its logins with its own random key, made on the first start and kept next to its database. Before, all installations shared one key that was part of the public image. Everyone signs in once after this update

@@ -7,6 +7,11 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## TODO
 
+## [0.12.141] - 2026-11-30
+### Changed
+- Security: every installation now signs its logins with its own random key, made on the first start and kept next to its database. Before, all installations shared one key that was part of the public image. Everyone signs in once after this update
+- nothing else changes
+
 ## [0.12.140] - 2026-11-29
 ### Changed
 - History is now kept for the past 3 months, always: device activity and logs older than 3 months are removed automatically (a few minutes after start and then once a day), together with login tokens that can no longer be used. Device usage totals therefore cover the past 3 months

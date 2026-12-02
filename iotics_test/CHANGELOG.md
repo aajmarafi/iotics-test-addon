@@ -7,6 +7,13 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## TODO
 
+## [0.13.5] - 2026-12-02
+### Changed
+- Test build
+- Scenes: Home Assistant now switches all devices of a scene at the same time instead of one after another (scene 12 AM took about 6 seconds). Scenes made before switch over automatically the first time they are run from the app (that run is still one after another)
+- the scene editor still shows the same list of devices
+- Docker Hub: public builds now also update the `latest` tag of iotics/iotics-controller (it was still 0.12.122). New page text for Docker Hub (`public-addon/DOCKERHUB.md`: HAOS app install, requirements, 64-bit only, updating, links) and a workflow "Docker Hub public page and latest tag" that moves `latest` and replaces the page.
+
 ## [0.13.4] - 2026-11-30
 ### Changed
 - Test build

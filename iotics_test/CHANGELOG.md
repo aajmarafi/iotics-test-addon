@@ -7,6 +7,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## TODO
 
+## [0.13.11] - 2026-12-03
+### Changed
+- A location keeps its Home Assistant address unless an admin confirms a switch - a connect or login with a different address for a location that already has one is refused (HTTP 409) unless the app sends confirmChange - before this the add-location flow run over the public IP could point a location at another server s Home Assistant
+
 ## [0.13.10] - 2026-12-03
 ### Changed
 - Fixed: after a Home Assistant restart or update every device showed as offline in the app until the controller was restarted - the controller now reconnects to Home Assistant by itself within about 10 seconds and sends the apps the current state of every device

@@ -7,6 +7,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## TODO
 
+## [0.13.12] - 2026-12-03
+### Changed
+- Fixed: a Home Assistant connect that fails no longer keeps the new address - the location gets its previous Home Assistant back (or none if it had none)
+
 ## [0.13.11] - 2026-12-03
 ### Changed
 - A location keeps its Home Assistant address unless an admin confirms a switch - a connect or login with a different address for a location that already has one is refused (HTTP 409) unless the app sends confirmChange - before this the add-location flow run over the public IP could point a location at another server s Home Assistant

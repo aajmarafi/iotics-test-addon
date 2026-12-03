@@ -7,8 +7,32 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## TODO
 
+## [0.13.9] - 2026-12-03
+### Changed
+- Test add-on brought up to the public 0.13.8 code (same code
+- parallel scenes, import skips/marks devices disabled in Home Assistant, related entities for the AC LED button)
+- 0.13.8 published to all users on 2026-12-03 (iotics-live/iotics-Controller 3dad32a); ARM64 start check passed (run 46972089264); Docker Hub `latest` = 0.13.8
+
+## [0.13.8] - 2026-12-03
+### Changed
+- Public release: import list can include devices disabled in Home Assistant when the app asks (includeDisabled=true, marked isDisabled) for the app Show disabled devices tick
+- Import list: the app can ask for devices that are disabled in Home Assistant too (`GET import_home_assistant_entities/rooms?includeDisabled=true`); they come marked `isDisabled`. Without the question nothing changes (disabled devices stay hidden, older apps see the same list as in 0.13.7)
+- 0.13.7 published to all users on 2026-12-02 (iotics-live/iotics-Controller 7b8e8d5: config.json 0.13.7 + changelog entry); ARM64 start check passed (run 46956669767); Docker Hub `latest` = 0.13.7
+
+## [0.13.7] - 2026-12-02
+### Changed
+- Public release of test builds 0.13.4-0.13.6: scenes switch all their devices at the same time (only scenes/automations made in iotics)
+- import no longer offers devices disabled in Home Assistant
+- new GET /states/{entityId}/related for the app AC LED button
+
+## [0.13.6] - 2026-12-02
+### Changed
+- New: the app can ask which other Home Assistant entities belong to the same device (GET /states/{entityId}/related), used for the AC LED button
+- Test build
+
 ## [0.13.5] - 2026-12-02
 ### Changed
+- Only scenes and automations made in iotics are switched to "all at the same time"; automations imported from Home Assistant are never changed (they keep their own order and settings)
 - Test build
 - Scenes: Home Assistant now switches all devices of a scene at the same time instead of one after another (scene 12 AM took about 6 seconds). Scenes made before switch over automatically the first time they are run from the app (that run is still one after another)
 - the scene editor still shows the same list of devices

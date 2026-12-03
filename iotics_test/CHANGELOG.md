@@ -7,6 +7,11 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## TODO
 
+## [0.13.10] - 2026-12-03
+### Changed
+- Fixed: after a Home Assistant restart or update every device showed as offline in the app until the controller was restarted - the controller now reconnects to Home Assistant by itself within about 10 seconds and sends the apps the current state of every device
+- Fixed: closing a dead Home Assistant connection could stop the whole controller (Home Assistant then restarted it)
+
 ## [0.13.9] - 2026-12-03
 ### Changed
 - Test add-on brought up to the public 0.13.8 code (same code

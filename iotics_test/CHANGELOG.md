@@ -7,13 +7,19 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## TODO
 
+## [0.13.16] - 2026-12-09
+### Changed
+- Fixed: installing from the app on a server that already has the controller could leave the location showing Reconnecting for Home Assistant until an admin disconnected and connected it again - the connect request of the app's install flow replaced the location's working long-lived Home Assistant token with the app's own sign-in token, which Home Assistant only accepts for 30 minutes - now a location that is already connected to the same Home Assistant and answers keeps its connection, and otherwise the controller exchanges the app's token for a long-lived one before saving it
+- 0.13.15 published to all users on 2026-12-09 (iotics-live/iotics-Controller 41b1830); ARM64 start check passed (run 48251624368); mail goes through Zoho (smtppro.zoho.com, login ali@iotics.live with the app password in the SMTPPASSWORD secret, sender alias DoNotReply@iotics.live)
+
+## [0.13.15] - 2026-12-09
+### Changed
+- Public release of test build 0.13.14 - the controller's own mails (email confirmation, email removal, passcode reminder, owner password recovery) work again: they are sent through a new mail service (the old one no longer accepted the controller's login, so adding an email hung or ended in Bad Request) - when a mail cannot be sent the controller now answers with a clear message and creating a user is no longer failed by it
+
 ## [0.13.14] - 2026-12-09
 ### Changed
 - Mail: the controller's own mails (email confirmation, email removal, passcode reminder, owner password recovery) are sent through Zoho Mail (smtppro.zoho.com, sender DoNotReply@iotics.live) instead of the Azure mail service, whose login was no longer accepted - adding an email in the app hung during set-up or ended in Bad Request
 - Mail: when a mail cannot be sent the controller answers with a clear message (The email could not be sent right now. Please try again later.) instead of an empty error - creating a user is no longer failed by it (the email stays unconfirmed) - the controller waits at most 20 seconds for the mail server
-- Mail: the controller's own mails (email confirmation, email removal, passcode reminder, owner password recovery) are sent through Zoho Mail (smtppro.zoho.com, sender DoNotReply@iotics.live) instead of the Azure mail service, whose login is no longer accepted ("535 Authentication unsuccessful") - every such mail failed, so adding an email in the app hung during set-up or ended in "Bad Request". The mail login is read from the repository secrets SMTP_USERNAME / SMTP_PASSWORD at build time
-- Mail: when a mail cannot be sent the controller answers with a clear message ("The email could not be sent right now. Please try again later.") instead of an empty error; creating a user is no longer failed by it (the email stays unconfirmed); the controller waits at most 20 seconds for the mail server
-- 0.13.13 published to all users on 2026-12-03 (iotics-live/iotics-Controller 87c855e); ARM64 start check passed (run 47096270025); Docker Hub `latest` = 0.13.13
 
 ## [0.13.13] - 2026-12-03
 ### Changed

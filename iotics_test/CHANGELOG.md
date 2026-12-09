@@ -7,6 +7,18 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## TODO
 
+## [0.13.14] - 2026-12-09
+### Changed
+- Mail: the controller's own mails (email confirmation, email removal, passcode reminder, owner password recovery) are sent through Zoho Mail (smtppro.zoho.com, sender DoNotReply@iotics.live) instead of the Azure mail service, whose login was no longer accepted - adding an email in the app hung during set-up or ended in Bad Request
+- Mail: when a mail cannot be sent the controller answers with a clear message (The email could not be sent right now. Please try again later.) instead of an empty error - creating a user is no longer failed by it (the email stays unconfirmed) - the controller waits at most 20 seconds for the mail server
+- Mail: the controller's own mails (email confirmation, email removal, passcode reminder, owner password recovery) are sent through Zoho Mail (smtppro.zoho.com, sender DoNotReply@iotics.live) instead of the Azure mail service, whose login is no longer accepted ("535 Authentication unsuccessful") - every such mail failed, so adding an email in the app hung during set-up or ended in "Bad Request". The mail login is read from the repository secrets SMTP_USERNAME / SMTP_PASSWORD at build time
+- Mail: when a mail cannot be sent the controller answers with a clear message ("The email could not be sent right now. Please try again later.") instead of an empty error; creating a user is no longer failed by it (the email stays unconfirmed); the controller waits at most 20 seconds for the mail server
+- 0.13.13 published to all users on 2026-12-03 (iotics-live/iotics-Controller 87c855e); ARM64 start check passed (run 47096270025); Docker Hub `latest` = 0.13.13
+
+## [0.13.13] - 2026-12-03
+### Changed
+- Public release of the test builds 0.13.10-0.13.12 - reconnects to Home Assistant by itself after a Home Assistant restart or update and sends the apps the current states - a broken Home Assistant connection can no longer stop the controller - a location keeps its Home Assistant address unless an admin confirms a switch - a failed connect keeps the previous settings
+
 ## [0.13.12] - 2026-12-03
 ### Changed
 - Fixed: a Home Assistant connect that fails no longer keeps the new address - the location gets its previous Home Assistant back (or none if it had none)

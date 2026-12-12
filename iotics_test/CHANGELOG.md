@@ -7,10 +7,17 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## TODO
 
+## [0.13.18] - 2026-12-12
+### Changed
+- Fixed: after Home Assistant moved to a new address (for example a new subnet), the controller's own page kept loading and signing in with the new address did not get through. The controller now stops waiting on the old address for every request, and a new address typed on the controller's page replaces the old one
+
+## [0.13.17] - 2026-12-09
+### Changed
+- Public release of test build 0.13.16 - installing from the app on a server that already has the controller no longer leaves the location showing Reconnecting for Home Assistant: a location that is already connected keeps its connection, and the controller now saves a long-lived Home Assistant token instead of the app's 30-minute sign-in token
+
 ## [0.13.16] - 2026-12-09
 ### Changed
 - Fixed: installing from the app on a server that already has the controller could leave the location showing Reconnecting for Home Assistant until an admin disconnected and connected it again - the connect request of the app's install flow replaced the location's working long-lived Home Assistant token with the app's own sign-in token, which Home Assistant only accepts for 30 minutes - now a location that is already connected to the same Home Assistant and answers keeps its connection, and otherwise the controller exchanges the app's token for a long-lived one before saving it
-- 0.13.15 published to all users on 2026-12-09 (iotics-live/iotics-Controller 41b1830); ARM64 start check passed (run 48251624368); mail goes through Zoho (smtppro.zoho.com, login ali@iotics.live with the app password in the SMTPPASSWORD secret, sender alias DoNotReply@iotics.live)
 
 ## [0.13.15] - 2026-12-09
 ### Changed

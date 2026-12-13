@@ -7,6 +7,12 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## TODO
 
+## [0.13.22] - 2026-12-13
+### Changed
+- Clients pages (IP addresses, whitelist / blacklist, devices, Fail2ban settings, device names): admins now have the same full access as the owner (before: owner only)
+- Clients: a device's own name can be removed again (empty name = back to its original "type / model (OS)" name)
+- before, a name could only be replaced by another one
+
 ## [0.13.21] - 2026-12-13
 ### Changed
 - Clients: an app session now shows as connected or disconnected the moment its live connection opens or closes (before, it stayed connected until its sign-in token ran out, up to 5 minutes after the app was closed, and could show disconnected for the last minute before each token renewal). The controller tells the open apps at once (new live message ClientConnectionsChanged), so the app's Clients page updates without a refresh

@@ -7,6 +7,13 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## TODO
 
+## [0.13.26] - 2026-12-13
+### Changed
+- Notifications: a camera no longer sends a 'has the following changes' notification every few minutes when Home Assistant renews its access token (access_token and entity_picture are always ignored)
+- those notifications also showed the camera tokens
+- Notification settings: the camera properties access_token, entity_picture, motion_detection, frontend_stream_type, brand, model_name and restream_type are blocked by default - new locations get them and existing locations get them added once at the first start
+- Notification settings: the two property lists are now Blocked and Not blocked (admin page and API). Built-in properties are never deleted and can only be moved between the lists, properties an owner added himself can be deleted from either list, and a new property is blocked straight away
+
 ## [0.13.25] - 2026-12-13
 ### Changed
 - Clients: an app whose IP address is blacklisted is told so over its live connection just before it is cut off, so it can show its banned message at once instead of after its next failed request

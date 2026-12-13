@@ -7,6 +7,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## TODO
 
+## [0.13.25] - 2026-12-13
+### Changed
+- Clients: an app whose IP address is blacklisted is told so over its live connection just before it is cut off, so it can show its banned message at once instead of after its next failed request
+
 ## [0.13.24] - 2026-12-13
 ### Changed
 - Clients: an IP address typed onto the blacklist now also disconnects the app devices already connected from it, the same as blacklisting it from the list

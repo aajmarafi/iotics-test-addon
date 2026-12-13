@@ -1,6 +1,6 @@
 {
   "name": "Iotics (test)",
-  "version": "0.13.23",
+  "version": "0.13.24",
   "slug": "iotics",
   "image": "aliajmarafi/iotics-test",
   "description": "Iotics controller - private test builds",

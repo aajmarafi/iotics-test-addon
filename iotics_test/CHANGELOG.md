@@ -7,6 +7,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## TODO
 
+## [0.13.24] - 2026-12-13
+### Changed
+- Clients: an IP address typed onto the blacklist now also disconnects the app devices already connected from it, the same as blacklisting it from the list
+
 ## [0.13.23] - 2026-12-13
 ### Changed
 - Clients: blacklisting an IP address now disconnects the app devices connected from it right away - their sessions are ended, their live connection is closed and they get no new sign-in token (before, a connected device kept working until it had to sign in again). Only while Fail2ban is enabled, and the controller's own web page is not affected

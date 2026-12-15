@@ -7,10 +7,14 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## TODO
 
+## [0.13.32] - 2026-12-15
+### Changed
+- Cameras: the [camera] lines now show in the add-on Log (they only went to the controller internal log file)
+- Cameras: the [camera] lines now show in the add-on Log (they only went to the controller's internal log file)
+
 ## [0.13.31] - 2026-12-15
 ### Changed
 - Cameras: log lines (prefix [camera]) for each live video - asked (from home / from outside), Home Assistant answer time and addresses, closed by the phone, and the mobile-data relay (opened, first use, closed with time and KB sent)
-- Cameras: log lines (prefix [camera]) for each live video - asked (from home / from outside), Home Assistant's answer time and addresses, closed by the phone, and the mobile-data relay (opened, first use, closed with time and KB sent) - to follow camera switching in the app's Log
 
 ## [0.13.30] - 2026-12-15
 ### Changed

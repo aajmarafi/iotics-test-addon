@@ -7,6 +7,13 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## TODO
 
+## [0.13.28] - 2026-12-15
+### Changed
+- Cameras: WebRTC live video - the live session to Home Assistant now stays open after the start (it was closed about a second after the video started, so the app's network addresses were refused)
+- Cameras: WebRTC live video starts faster - the controller answers the app as soon as Home Assistant does (no 1.2 s wait) and keeps one connection to Home Assistant open per home (opened in advance while camera pictures are on screen, closed after 10 minutes unused)
+- Cameras: WebRTC live video starts faster - the controller answers the app as soon as Home Assistant does (it waited 1.2 s for network addresses, the app now picks them up itself), and keeps one connection to Home Assistant open per home instead of a new one with a new login for every live view (camera pictures on screen open it in advance; closed after 10 minutes unused)
+- Cameras: WebRTC live video - the live session to Home Assistant now stays open after the start (it was closed about a second after the video started, so the app's network addresses were refused and later ones from Home Assistant were lost)
+
 ## [0.13.27] - 2026-12-15
 ### Changed
 - Cameras: WebRTC live video - the app can get the same near-instant live video as Home Assistant's own camera view (under 1 s behind instead of about 15 s), the controller relays the app's WebRTC set-up to Home Assistant's camera WebRTC API
@@ -14,8 +21,6 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Build checks now run on the owner's Mac (GitHub self-hosted runner), no change to the controller itself
 - 0.13.20 published to all users on 2026-12-12 (0.13.19 earlier the same day); ARM64 start check passed (run 48934452784); mail goes through Zoho (smtppro.zoho.com, login ali@iotics.live with the app password in the SMTPPASSWORD secret, sender alias DoNotReply@iotics.live)
 - 0.13.21 to 0.13.26 are test builds only (2026-12-13: Clients live connected state; Clients pages for admins, device name can be cleared; blacklisting cuts connected app devices off, caller's own address marked); not public yet
-- Cameras: when an admin disconnects Home Assistant, live camera video stops at once (before, an open video could keep running for up to 3 minutes)
-- Cameras: WebRTC live video - the app can now get the same near-instant live video as Home Assistant's own page (under 1 s behind instead of about 15 s). The controller passes the app's WebRTC set-up to Home Assistant (new camera/webrtc/offer, candidate, candidates and close requests, login required) and the video goes between the app and Home Assistant; disconnecting Home Assistant ends these live views too
 
 ## [0.13.26] - 2026-12-13
 ### Changed

@@ -7,9 +7,14 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## TODO
 
+## [0.13.30] - 2026-12-15
+### Changed
+- Cameras: live video away from home without another router port - new websocket /camera/webrtc/tunnel carries the app's WebRTC connection, on the controller's own address and port, to Home Assistant's WebRTC TCP port inside the home (only Home Assistant's address can be reached)
+- plain websockets enabled in the backend
+- Cameras: live video away from home without another router port - new websocket /camera/webrtc/tunnel carries the app's WebRTC connection, on the controller's own address and port, to Home Assistant's WebRTC TCP port inside the home (only Home Assistant's address can be reached); plain websockets enabled in the backend
+
 ## [0.13.29] - 2026-12-15
 ### Changed
-- Cameras: WebRTC live video away from home - new /camera/webrtc/config gives the app Home Assistant's STUN/TURN servers, so the phone can find a way to Home Assistant from outside the home network
 - Cameras: WebRTC live video away from home - new /camera/webrtc/config gives the app Home Assistant's STUN/TURN servers, so the phone can find a way to Home Assistant from outside the home network
 
 ## [0.13.28] - 2026-12-15

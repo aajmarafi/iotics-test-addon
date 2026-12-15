@@ -7,12 +7,15 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## TODO
 
+## [0.13.29] - 2026-12-15
+### Changed
+- Cameras: WebRTC live video away from home - new /camera/webrtc/config gives the app Home Assistant's STUN/TURN servers, so the phone can find a way to Home Assistant from outside the home network
+- Cameras: WebRTC live video away from home - new /camera/webrtc/config gives the app Home Assistant's STUN/TURN servers, so the phone can find a way to Home Assistant from outside the home network
+
 ## [0.13.28] - 2026-12-15
 ### Changed
 - Cameras: WebRTC live video - the live session to Home Assistant now stays open after the start (it was closed about a second after the video started, so the app's network addresses were refused)
 - Cameras: WebRTC live video starts faster - the controller answers the app as soon as Home Assistant does (no 1.2 s wait) and keeps one connection to Home Assistant open per home (opened in advance while camera pictures are on screen, closed after 10 minutes unused)
-- Cameras: WebRTC live video starts faster - the controller answers the app as soon as Home Assistant does (it waited 1.2 s for network addresses, the app now picks them up itself), and keeps one connection to Home Assistant open per home instead of a new one with a new login for every live view (camera pictures on screen open it in advance; closed after 10 minutes unused)
-- Cameras: WebRTC live video - the live session to Home Assistant now stays open after the start (it was closed about a second after the video started, so the app's network addresses were refused and later ones from Home Assistant were lost)
 
 ## [0.13.27] - 2026-12-15
 ### Changed

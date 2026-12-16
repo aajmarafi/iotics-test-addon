@@ -7,10 +7,14 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## TODO
 
+## [0.13.35] - 2026-12-16
+### Changed
+- Cameras, smaller video: go2rtc hass source fails with current Home Assistant WebRTC (hass: wrong response) - go2rtc now gets the camera through the controller (internal WHEP bridge, loopback only), which asks Home Assistant exactly like the phone does
+- Cameras, smaller video: go2rtc's own "hass://" source doesn't work with Home Assistant's current WebRTC ("hass: wrong response", test on 0.13.34) - go2rtc now gets the camera through the controller (new internal WHEP bridge /internal/whep/..., loopback only), which asks Home Assistant exactly like the phone does
+
 ## [0.13.34] - 2026-12-16
 ### Changed
 - Cameras, smaller video: go2rtc 1.10 refused the stream (source with spaces may be insecure) - bit rate settings moved into go2rtc start-up file (h264 presets), the stream itself has no spaces
-- Cameras, smaller video: go2rtc 1.10 refused the stream ("source with spaces may be insecure") - bit rate settings moved into go2rtc's start-up file (h264 presets), the stream itself has no spaces (found 2026-12-16 in the first test on 0.13.33)
 
 ## [0.13.33] - 2026-12-16
 ### Changed

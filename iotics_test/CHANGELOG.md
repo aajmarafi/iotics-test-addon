@@ -7,12 +7,16 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## TODO
 
+## [0.13.34] - 2026-12-16
+### Changed
+- Cameras, smaller video: go2rtc 1.10 refused the stream (source with spaces may be insecure) - bit rate settings moved into go2rtc start-up file (h264 presets), the stream itself has no spaces
+- Cameras, smaller video: go2rtc 1.10 refused the stream ("source with spaces may be insecure") - bit rate settings moved into go2rtc's start-up file (h264 presets), the stream itself has no spaces (found 2026-12-16 in the first test on 0.13.33)
+
 ## [0.13.33] - 2026-12-16
 ### Changed
 - Cameras: smaller live video for slow connections (first test) - controller includes go2rtc and ffmpeg, quality small = camera from Home Assistant made about 960 px wide at ~1 Mbit/s (graphics chip when available), over the same relay
 - up to 4 cameras at once
 - test add-on gets video access
-- Cameras: smaller live video for slow connections (first test) - the controller now includes go2rtc and ffmpeg; on request (quality "small") it takes the camera from Home Assistant by its name, makes it about 960 px wide at ~1 Mbit/s (with the server's graphics chip when there is one; the test add-on now has access to it) and sends it over the same relay. Up to 4 cameras at once, shared by all viewers. Camera settings stay unchanged. Log lines "[camera] smaller video ..."
 
 ## [0.13.32] - 2026-12-15
 ### Changed

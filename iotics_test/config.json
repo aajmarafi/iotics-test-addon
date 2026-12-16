@@ -1,6 +1,6 @@
 {
   "name": "Iotics (test)",
-  "version": "0.13.32",
+  "version": "0.13.33",
   "slug": "iotics",
   "image": "aliajmarafi/iotics-test",
   "description": "Iotics controller - private test builds",
@@ -15,6 +15,7 @@
   "hassio_role": "default",
   "homeassistant_api": true,
   "apparmor": true,
+  "video": true,
   "map": ["addon_config:rw", "homeassistant_config:rw", "share:rw", "backup:rw", "media:rw"],
   "options": {},
   "schema": {},

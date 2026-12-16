@@ -7,6 +7,11 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## TODO
 
+## [0.13.36] - 2026-12-16
+### Changed
+- Cameras, smaller video: wait until the camera video is in go2rtc (one picture, max 10 s) before shrinking it - ffmpeg opened the empty source and gave up (Invalid data found)
+- Cameras, smaller video: wait until the camera's video is in go2rtc (one picture, max 10 s) before shrinking it - ffmpeg opened the empty source and gave up ("Invalid data found", test on 0.13.35); log line with the time and result
+
 ## [0.13.35] - 2026-12-16
 ### Changed
 - Cameras, smaller video: go2rtc hass source fails with current Home Assistant WebRTC (hass: wrong response) - go2rtc now gets the camera through the controller (internal WHEP bridge, loopback only), which asks Home Assistant exactly like the phone does

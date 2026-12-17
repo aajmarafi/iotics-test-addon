@@ -7,10 +7,14 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## TODO
 
+## [0.13.38] - 2026-12-17
+### Changed
+- Cameras, smaller video (test): 640x360 at about 0.6 Mbit/s, made without the graphics chip (the test server's chip refused to scale)
+- Cameras, smaller video (test): 640x360 at about 0.6 Mbit/s, made without the graphics chip - the test server's chip refused to scale ("VAProfile is not supported", test on 0.13.37; video-only fixed the "Invalid data" error)
+
 ## [0.13.37] - 2026-12-17
 ### Changed
 - Cameras, smaller video (test): video only, ffmpeg waits longer for the camera and writes detailed logs while opening it (still Invalid data found on 0.13.36)
-- Cameras, smaller video (test): video only, ffmpeg waits longer for the camera and writes detailed logs while opening it - it still couldn't open the source ("Invalid data found", test on 0.13.36; the camera's first picture arrived after 8.9 s)
 
 ## [0.13.36] - 2026-12-16
 ### Changed

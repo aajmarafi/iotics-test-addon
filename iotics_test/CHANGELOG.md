@@ -7,10 +7,14 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## TODO
 
+## [0.13.39] - 2026-12-19
+### Changed
+- Cameras, smaller video (test): faster start and more time - no warm-up picture, ffmpeg no longer waits up to 10 s analysing, go2rtc may take 30 s instead of 15 s
+- Cameras, smaller video (test): faster start and more time - no warm-up picture (go2rtc restarted the camera video anyway, ~6 s lost), ffmpeg no longer waits up to 10 s analysing, go2rtc may take 30 s instead of 15 s (0.13.38 test: resizing started but took 13-24 s and timed out)
+
 ## [0.13.38] - 2026-12-17
 ### Changed
 - Cameras, smaller video (test): 640x360 at about 0.6 Mbit/s, made without the graphics chip (the test server's chip refused to scale)
-- Cameras, smaller video (test): 640x360 at about 0.6 Mbit/s, made without the graphics chip - the test server's chip refused to scale ("VAProfile is not supported", test on 0.13.37; video-only fixed the "Invalid data" error)
 
 ## [0.13.37] - 2026-12-17
 ### Changed

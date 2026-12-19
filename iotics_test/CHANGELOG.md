@@ -7,10 +7,14 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## TODO
 
+## [0.13.40] - 2026-12-19
+### Changed
+- Cameras, smaller video (test): detailed go2rtc WebRTC logs and the answer's address lines (the phone reached go2rtc but got no reply)
+- Cameras, smaller video (test): detailed go2rtc WebRTC logs and the answer's address lines - the phone reached go2rtc's WebRTC port but got no reply (0.8.95 + 0.13.39 test: answered in 12.4 s, phone sent 4-5 KB, go2rtc sent 0)
+
 ## [0.13.39] - 2026-12-19
 ### Changed
 - Cameras, smaller video (test): faster start and more time - no warm-up picture, ffmpeg no longer waits up to 10 s analysing, go2rtc may take 30 s instead of 15 s
-- Cameras, smaller video (test): faster start and more time - no warm-up picture (go2rtc restarted the camera video anyway, ~6 s lost), ffmpeg no longer waits up to 10 s analysing, go2rtc may take 30 s instead of 15 s (0.13.38 test: resizing started but took 13-24 s and timed out)
 
 ## [0.13.38] - 2026-12-17
 ### Changed

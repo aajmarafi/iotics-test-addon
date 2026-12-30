@@ -7,6 +7,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## TODO
 
+## [0.13.51] - 2026-12-30
+### Changed
+- Camera: the smaller video made by the controller (test) is switched off - Live always plays the camera's own video as Home Assistant sends it. The code stays in place for later
+
 ## [0.13.50] - 2026-12-30
 ### Changed
 - Camera, smaller video (test): automatic - the controller times the server's graphics chip against its processor once and lets the chip do the whole job (read, shrink, compress) when it works and is cheaper

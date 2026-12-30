@@ -7,9 +7,14 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## TODO
 
+## [0.13.45] - 2026-12-30
+### Changed
+- Camera, smaller video (test): lighter on the server - 15 pictures a second and a lighter conversion setting (one stream took 31-37 % CPU)
+- Camera, smaller video (test): kept ready for 30 s after use instead of 90 s
+- Camera, smaller video (test): sound - the camera's own sound is passed through untouched (was picture only)
+
 ## [0.13.44] - 2026-12-30
 ### Changed
-- Camera, smaller video (test): keep-warm now works - the camera is registered with the video helper once instead of on every start (that replaced the running stream and started the converter from zero)
 - Camera, smaller video (test): keep-warm now works - the controller told the video helper about the camera again on every start, which replaced the running stream and started the converter from zero (0.13.43 test: 7 s again). Now it tells it once.
 
 ## [0.13.43] - 2026-12-30

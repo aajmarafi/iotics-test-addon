@@ -7,6 +7,11 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## TODO
 
+## [0.13.50] - 2026-12-30
+### Changed
+- Camera, smaller video (test): automatic - the controller times the server's graphics chip against its processor once and lets the chip do the whole job (read, shrink, compress) when it works and is cheaper
+- if the chip then fails on a camera it switches to the processor by itself
+
 ## [0.13.49] - 2026-12-30
 ### Changed
 - Camera, smaller video (test): the processor log now also shows which step of the converter is busy (0.13.48: the graphics chip passed its test but the converter still used a whole core)

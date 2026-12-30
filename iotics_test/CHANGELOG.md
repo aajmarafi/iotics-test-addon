@@ -7,10 +7,14 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## TODO
 
+## [0.13.41] - 2026-12-30
+### Changed
+- Cameras, smaller video (test): go2rtc now answers the phone (connections through the internal address were ignored, so the video never started)
+- Cameras, smaller video (test): go2rtc now answers the phone - the controller passes the phone's connection to go2rtc on the internal address 127.0.0.1, which go2rtc ignored (webrtc filters: loopback was off), so the video never started
+
 ## [0.13.40] - 2026-12-19
 ### Changed
 - Cameras, smaller video (test): detailed go2rtc WebRTC logs and the answer's address lines (the phone reached go2rtc but got no reply)
-- Cameras, smaller video (test): detailed go2rtc WebRTC logs and the answer's address lines - the phone reached go2rtc's WebRTC port but got no reply (0.8.95 + 0.13.39 test: answered in 12.4 s, phone sent 4-5 KB, go2rtc sent 0)
 
 ## [0.13.39] - 2026-12-19
 ### Changed

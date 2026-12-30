@@ -7,6 +7,11 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## TODO
 
+## [0.13.47] - 2026-12-30
+### Changed
+- Camera, smaller video (test): lighter on the server - reading the camera's full-size video was the heavy part (converter used a whole processor core)
+- it now skips a smoothing step that can't be seen at 640x360
+
 ## [0.13.46] - 2026-12-30
 ### Changed
 - Camera, smaller video (test): the log now shows which part uses the processor (converter, video helper or controller) while a smaller video runs - 0.13.45 did not lower it

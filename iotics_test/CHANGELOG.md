@@ -7,11 +7,14 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## TODO
 
+## [0.13.43] - 2026-12-30
+### Changed
+- Cameras, smaller video (test): kept warm for 90 s after it was last asked for, so switching back to it starts in about a second instead of 5-10 s
+- Cameras, smaller video (test): kept warm for 90 s after it was last asked for (a silent second viewer inside the controller), so switching back to it starts in about a second instead of 5-10 s; the slot for the 4-camera limit is freed after 120 s (was 60 s)
+
 ## [0.13.42] - 2026-12-30
 ### Changed
-- Cameras, smaller video (test): starts faster - no 5 s wait for STUN servers, ffmpeg studies the video 0.5 s instead of up to 5 s
-- go2rtc pinned to 1.11.0
-- Cameras, smaller video (test): go2rtc pinned to 1.11.0 (the build took whatever was latest); starts faster - go2rtc no longer waits 5 s for STUN servers it doesn't need (ice_servers empty), and ffmpeg studies the camera video for 0.5 s instead of up to 5 s; 0.13.41 needed 12 s from request to answer
+- Cameras, smaller video (test): starts faster - no 5 s wait for STUN servers, ffmpeg studies the video 0.5 s instead of up to 5 s; go2rtc pinned to 1.11.0
 
 ## [0.13.41] - 2026-12-30
 ### Changed

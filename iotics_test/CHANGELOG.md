@@ -7,6 +7,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## TODO
 
+## [0.13.46] - 2026-12-30
+### Changed
+- Camera, smaller video (test): the log now shows which part uses the processor (converter, video helper or controller) while a smaller video runs - 0.13.45 did not lower it
+
 ## [0.13.45] - 2026-12-30
 ### Changed
 - Camera, smaller video (test): lighter on the server - 15 pictures a second and a lighter conversion setting (one stream took 31-37 % CPU)

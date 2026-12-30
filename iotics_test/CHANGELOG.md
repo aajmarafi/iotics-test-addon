@@ -7,6 +7,11 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## TODO
 
+## [0.13.48] - 2026-12-30
+### Changed
+- Camera, smaller video (test): automatic - the controller tests once whether the server's graphics chip can read the camera video and uses it
+- otherwise the processor as before. Nothing to set up
+
 ## [0.13.47] - 2026-12-30
 ### Changed
 - Camera, smaller video (test): lighter on the server - reading the camera's full-size video was the heavy part (converter used a whole processor core)

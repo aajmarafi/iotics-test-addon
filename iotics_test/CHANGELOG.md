@@ -7,10 +7,14 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## TODO
 
+## [0.13.44] - 2026-12-30
+### Changed
+- Camera, smaller video (test): keep-warm now works - the camera is registered with the video helper once instead of on every start (that replaced the running stream and started the converter from zero)
+- Camera, smaller video (test): keep-warm now works - the controller told the video helper about the camera again on every start, which replaced the running stream and started the converter from zero (0.13.43 test: 7 s again). Now it tells it once.
+
 ## [0.13.43] - 2026-12-30
 ### Changed
 - Cameras, smaller video (test): kept warm for 90 s after it was last asked for, so switching back to it starts in about a second instead of 5-10 s
-- Cameras, smaller video (test): kept warm for 90 s after it was last asked for (a silent second viewer inside the controller), so switching back to it starts in about a second instead of 5-10 s; the slot for the 4-camera limit is freed after 120 s (was 60 s)
 
 ## [0.13.42] - 2026-12-30
 ### Changed
